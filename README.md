@@ -13,7 +13,7 @@
 ### Install
 
 ```bash
-git clone https://github.com/mrvanshgoel/VisionAssist.git
+git clone https://github.com/codingchamp74-arch/VisionAssist
 cd VisionAssist
 pip install -r requirements.txt
 ```
